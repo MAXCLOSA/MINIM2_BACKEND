@@ -8,6 +8,7 @@ import edu.upc.dsa.models.InventoryItem;
 import edu.upc.dsa.models.Item;
 import edu.upc.dsa.models.Level;
 import edu.upc.dsa.models.User;
+import edu.upc.dsa.models.Video;
 import org.apache.log4j.Logger;
 
 import java.util.ArrayList;
@@ -366,5 +367,16 @@ public class GameManagerImpl implements GameManager {
         }
         result.sort((a, b) -> Integer.compare(b.getPuntuacio(), a.getPuntuacio()));
         return result;
+    }
+
+    public List<Video> getVideos() {
+        logger.info("Entrant a getVideos");
+        List<Video> videos = new ArrayList<Video>();
+        videos.add(new Video("https://youtu.be/Mm6Ju0xhUW8", "Este video muestra la arquitectura de Android"));
+        videos.add(new Video("https://youtu.be/ITfRuRkf2TM", null));
+        videos.add(new Video("https://youtu.be/8DNjq50JWzg", "Este video muestra como hacer una SplashScreen"));
+        videos.add(new Video("https://youtu.be/iYkChDnH-vc", "Este video muestra los trucos de Espinete para programar en Android"));
+        logger.info("Sortint de getVideos amb " + videos.size() + " videos");
+        return videos;
     }
 }

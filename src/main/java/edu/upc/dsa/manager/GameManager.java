@@ -6,6 +6,7 @@ import edu.upc.dsa.models.InventoryItem;
 import edu.upc.dsa.models.Item;
 import edu.upc.dsa.models.Level;
 import edu.upc.dsa.models.User;
+import edu.upc.dsa.models.Video;
 
 import java.util.List;
 
@@ -58,4 +59,6 @@ public interface GameManager {
     List<GameSession> getGamesByUser(String userId);
 
     List<GameSession> getRanking();
+
+    List<Video> getVideos();
 }
